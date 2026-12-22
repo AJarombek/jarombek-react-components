@@ -1,5 +1,11 @@
 # jarombek-react-components
 
+![Maintained Label](https://img.shields.io/badge/Maintained-No-red?style=for-the-badge)
+![Deprecated Label](https://img.shields.io/badge/Deprecated-Yes-lightgray?style=for-the-badge)
+![Archived Label](https://img.shields.io/badge/Archived-Yes-lightgray?style=for-the-badge)
+
+> ⚠️ Code moved to [jarombek-com](https://github.com/AJarombek/jarombek-com)
+
 ### Overview
 
 Reusable React.js components for my [SaintsXCTF](https://saintsxctf.com) and [Jarombek.com](https://jarombek.com) 
